@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="44" viewBox="0 0 360 44" role="img" aria-labelledby="title desc">
+  <title id="title">self_hosted_projects</title><desc id="desc">Animated green glitch title: self_hosted_projects.</desc>
+  <text x="8" y="30" fill="#4ade80" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="24" font-weight="700">self_hosted_projects</text>
+  <g opacity=".65"><text x="6" y="30" fill="#86efac" font-family="monospace" font-size="24" font-weight="700">self_hosted_projects</text><text x="10" y="30" fill="#166534" font-family="monospace" font-size="24" font-weight="700">self_hosted_projects</text><animateTransform attributeName="transform" type="translate" values="0 0;-3 0;3 0;0 0" dur="2.6s" repeatCount="indefinite"/></g>
+  <rect x="8" y="36" width="238" height="2" fill="#4ade80"><animate attributeName="x" values="8;190;38;8" dur="2.6s" repeatCount="indefinite"/></rect>
+</svg>

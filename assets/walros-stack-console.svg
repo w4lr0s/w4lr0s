@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="270" viewBox="0 0 1200 270" role="img" aria-labelledby="title desc">
+  <title id="title">WalrOS technology stack</title>
+  <desc id="desc">A green-on-black Linux console summarising the WalrOS systems, containers, networking, security, automation and local AI stack.</desc>
+  <defs>
+    <linearGradient id="terminal" x2="0" y2="1"><stop stop-color="#031108"/><stop offset="1" stop-color="#000703"/></linearGradient>
+    <filter id="green-glow"><feGaussianBlur stdDeviation="1.5" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="1200" height="270" rx="12" fill="url(#terminal)" stroke="#166534" stroke-width="2"/>
+  <rect x="1" y="1" width="1198" height="34" rx="11" fill="#071d0d"/>
+  <circle cx="24" cy="18" r="5" fill="#166534"/><circle cx="42" cy="18" r="5" fill="#15803d"/><circle cx="60" cy="18" r="5" fill="#22c55e"/>
+  <text x="82" y="23" fill="#4ade80" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" letter-spacing="1">walros@walros-node:~$ cat stack.yml</text>
+  <text x="1078" y="23" fill="#4ade80" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">READY</text>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15">
+    <text x="34" y="66" fill="#4ade80">systems:</text><text x="180" y="66" fill="#86efac">linux · windows server · active directory · vmware</text>
+    <text x="34" y="98" fill="#4ade80">containers:</text><text x="180" y="98" fill="#86efac">docker · casaos · nas · reverse proxies</text>
+    <text x="34" y="130" fill="#4ade80">network:</text><text x="180" y="130" fill="#86efac">wireguard · pfsense · segmentation · remote access</text>
+    <text x="34" y="162" fill="#4ade80">security:</text><text x="180" y="162" fill="#86efac">kali · nmap · burp suite · hardening</text>
+    <text x="34" y="194" fill="#4ade80">automation:</text><text x="180" y="194" fill="#86efac">bash · powershell · sql · cron · systemd</text>
+    <text x="34" y="226" fill="#4ade80">local_ai:</text><text x="180" y="226" fill="#86efac">ollama · rag · self-hosted services</text>
+    <text x="34" y="254" fill="#4ade80">walros@walros-node:~$ <tspan fill="#bbf7d0">_</tspan></text>
+  </g>
+  <rect x="238" y="241" width="10" height="18" fill="#4ade80" filter="url(#green-glow)"><animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></rect>
+</svg>

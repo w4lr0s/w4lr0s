@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" role="img" aria-labelledby="title desc">
+  <title id="title">WalrOS online telemetry</title>
+  <desc id="desc">A pulsing cyan and violet telemetry node.</desc>
+  <defs>
+    <radialGradient id="g"><stop stop-color="#86efac"/><stop offset=".6" stop-color="#4ade80"/><stop offset="1" stop-color="#166534"/></radialGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="2.4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <circle cx="18" cy="18" r="11" fill="none" stroke="#166534" stroke-width="1"/>
+  <circle cx="18" cy="18" r="7" fill="url(#g)" filter="url(#glow)">
+    <animate attributeName="r" values="6;8;6" dur="2s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values=".65;1;.65" dur="2s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="18" cy="18" r="12" fill="none" stroke="#86efac" stroke-width="1" opacity=".6">
+    <animate attributeName="r" values="8;15;8" dur="2s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values=".7;0;.7" dur="2s" repeatCount="indefinite"/>
+  </circle>
+</svg>

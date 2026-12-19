@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="110" viewBox="0 0 1200 110" role="img" aria-labelledby="title desc">
+  <title id="title">WalrOS infrastructure trace</title>
+  <desc id="desc">An animated network trace moving through server nodes.</desc>
+  <defs><linearGradient id="bg" x2="1"><stop stop-color="#020b04"/><stop offset="1" stop-color="#071d0d"/></linearGradient><linearGradient id="flow"><stop stop-color="#22c55e"/><stop offset=".5" stop-color="#86efac"/><stop offset="1" stop-color="#4ade80"/></linearGradient><filter id="glow"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+  <rect width="1200" height="110" rx="14" fill="url(#bg)"/>
+  <path d="M25 74H160L220 30H390L455 74H620L700 30H870L940 74H1175" fill="none" stroke="#166534" stroke-width="2"/>
+  <path d="M25 74H160L220 30H390L455 74H620L700 30H870L940 74H1175" fill="none" stroke="url(#flow)" stroke-width="3" stroke-linecap="round" stroke-dasharray="9 20" filter="url(#glow)"><animate attributeName="stroke-dashoffset" from="0" to="-240" dur="2.5s" repeatCount="indefinite"/></path>
+  <g fill="#031108" stroke="#4ade80" stroke-width="2"><rect x="140" y="57" width="40" height="30" rx="5"/><rect x="370" y="15" width="40" height="30" rx="5"/><rect x="600" y="57" width="40" height="30" rx="5"/><rect x="850" y="15" width="40" height="30" rx="5"/><rect x="1145" y="57" width="40" height="30" rx="5"/></g>
+  <g fill="#4ade80"><circle cx="160" cy="72" r="4"/><circle cx="390" cy="30" r="4"/><circle cx="620" cy="72" r="4"/><circle cx="870" cy="30" r="4"/><circle cx="1165" cy="72" r="4"/></g>
+  <text x="26" y="24" fill="#86efac" font-family="monospace" font-size="12" letter-spacing="2">PACKET FLOW // WALROS LAB ROUTE</text>
+  <text x="1015" y="24" fill="#86efac" font-family="monospace" font-size="12">TRACE_OK</text>
+</svg>
